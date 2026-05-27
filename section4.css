@@ -1,0 +1,133 @@
+
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background-color: #fff0f5; 
+  margin: 0;
+  padding: 0;
+  color: #444;
+}
+
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+h1 {
+  color: #c2185b;
+  margin-bottom: 20px;
+}
+
+h2, h3 {
+  color: #ad1457;
+  margin-top: 0;
+}
+
+
+.section {
+  margin-bottom: 30px;
+  padding: 20px;
+  background-color: #fff0f5; 
+  border-radius: 8px;
+}
+
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #6a1b4d;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #f3c6d6;
+  background-color: #ffffff;
+}
+
+input:focus {
+  outline: none;
+  border-color: #e91e63;
+}
+
+
+.radio-group label {
+  display: flex;
+  align-items: center;
+  gap: 10px;          /* space between radio and text */
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  background-color: #ffffff;
+}
+
+table th, table td {
+  border: 1px solid #f3c6d6;
+  padding: 10px;
+  text-align: left;
+}
+
+table th {
+  background-color: #ffe4ec;
+  color: #6a1b4d;
+}
+
+.summary {
+  text-align: right;
+  margin-top: 15px;
+}
+
+.summary p {
+  margin: 6px 0;
+}
+
+.total {
+  font-size: 18px;
+  font-weight: bold;
+  color: #c2185b;
+}
+
+button {
+  background-color: #ffb6c1; /* pastel pink */
+  color: #6a1b4d;
+  border: none;
+  padding: 12px 24px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 25px;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #ff9eb5;
+}
+
+.link {
+  margin-top: 20px;
+}
+
+.link a {
+  text-decoration: none;
+  color: #c2185b;
+  font-weight: 600;
+}
+
+.link a:hover {
+  text-decoration: underline;
+}

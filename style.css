@@ -1,0 +1,34 @@
+/* === GLOBAL FONT + TEXT COLOUR (match groupmate) === */
+body {
+  background: #FFF0F5;
+  font-family: 'Quicksand', sans-serif;
+  color: #212529; /* normal text should NOT be pink */
+}
+
+/* Brand / heading pink */
+.text-pink {
+  color: #FF99AC;
+}
+
+/* Force navbar brand to stay pink (Bootstrap overrides it otherwise) */
+.navbar-brand {
+  color: #FF99AC !important;
+}
+
+/* Bootstrap 5.3 primary theme override (optional: match groupmate button tone) */
+:root {
+  --bs-primary: #FFB7B2;
+  --bs-primary-rgb: 255, 183, 178;
+}
+
+/* Optional: make sure buttons update correctly */
+.btn-primary {
+  --bs-btn-bg: #FFB7B2;
+  --bs-btn-border-color: #FFB7B2;
+  --bs-btn-hover-bg: #ff9e99;
+  --bs-btn-hover-border-color: #ff9e99;
+  --bs-btn-active-bg: #ff9e99;
+  --bs-btn-active-border-color: #ff9e99;
+  --bs-btn-color: #fff;
+  --bs-btn-hover-color: #fff;
+}
